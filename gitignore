@@ -1,0 +1,12 @@
+backend/data/*.db
+backend/data/*.db-journal
+screener.db
+*.db-journal
+.env
+.env.*
+backend/.venv/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+.pytest_cache/
+.DS_Store
